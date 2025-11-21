@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Meta tag para responsividade -->
+    <title>Ameaças à Vida Marinha</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #e0f7fa; /* Cor de fundo suave */
+            color: #333333; /* Texto escuro para contraste */
+            padding: 20px; /* Espaçamento interno */
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed; /* Fixa no topo da tela */
+            top: 0; left: 0; right: 0; /* Ocupa toda a largura */
+            background: rgba(98, 214, 213, 0.9); /* Verde musgo translúcido */
+            backdrop-filter: blur(6px); /* Desfoque de fundo */
+            display: flex; /* Alinha logo e menu */
+            justify-content: space-between; /* Espaço entre logo e navegação */
+            align-items: center; /* Centraliza verticalmente */
+            padding: 1rem 2rem; /* Espaçamento interno */
+            z-index: 1000; /* Fica acima dos outros elementos */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para profundidade */
+        }
+
+        header .logo {
+            display: flex; /* Coloca ícone e texto lado a lado */
+            align-items: center;
+        }
+
+        header .logo img {
+            width: 50px; /* Tamanho da imagem */
+            height: auto; /* Mantém a proporção da imagem */
+            margin-right: 8px; /* Espaço entre a imagem e o texto */
+        }
+
+        nav ul {
+            list-style: none; /* Remove marcadores da lista */
+            padding: 0; /* Remove padding */
+            display: flex; /* Alinha os itens em linha */
+            justify-content: center; /* Centraliza os itens */
+            gap: 10px; /* Espaço entre os itens reduzido */
+        }
+
+        nav a {
+            color: #333333; /* Cor do texto dos links ajustada para preto */
+            text-decoration: none; /* Remove sublinhado */
+            font-weight: bold; /* Negrito */
+            padding: 5px 10px; /* Espaçamento interno nos links */
+            border-radius: 5px; /* Bordas arredondadas nos links */
+            transition: background-color 0.3s; /* Transição suave para a cor de fundo */
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2); /* Efeito de hover */
+        }
+
+        h1 {
+            text-align: center;
+            color: #0077be; /* Cor azul para o título principal */
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            margin-top: 100px; /* Espaço para não ficar atrás do cabeçalho fixo */
+        }
+
+        h2 {
+            color: #0077be; /* Cor azul para subtítulos */
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            color: #0077be; /* Cor azul para os títulos das seções */
+            margin-bottom: 5px;
+        }
+
+        ul {
+            list-style-type: disc; /* Estilo de lista */
+            margin-left: 20px; /* Margem à esquerda */
+        }
+
+        p {
+            margin-bottom: 1rem; /* Margem inferior para parágrafos */
+            line-height: 1.6; /* Aumenta o espaçamento entre linhas */
+        }
+
+        .section {
+            background-color: #ffffff; /* Fundo branco para seções */
+            border-radius: 10px; /* Bordas arredondadas */
+            padding: 20px; /* Espaçamento interno */
+            margin-bottom: 20px; /* Margem inferior entre seções */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra para profundidade */
+        }
+
+        .action-section {
+            background-color: #0077be; /* Cor de fundo azul */
+            color: #ffffff; /* Texto branco */
+            padding: 20px; /* Espaçamento interno */
+            border-radius: 10px; /* Bordas arredondadas */
+            text-align: center; /* Centraliza o texto */
+        }
+
+        .action-section h2 {
+            margin-bottom: 10px; /* Margem inferior para o título */
+        }
+
+        .action-section ul {
+            list-style-type: none; /* Remove marcadores da lista */
+            padding: 0; /* Remove padding */
+        }
+
+        .action-section li {
+            margin: 10px 0; /* Margem entre os itens da lista */
+            font-size: 1.1rem; /* Tamanho do texto */
+        }
+
+        /* Media Queries para responsividade */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column; /* Alinha logo e menu em coluna em telas menores */
+                align-items: flex-start; /* Alinha itens à esquerda */
+            }
+
+            nav ul {
+                flex-direction: column; /* Alinha os itens do menu em coluna */
+                width: 100%; /* Ocupa toda a largura */
+            }
+
+            nav a {
+                width: 100%; /* Links ocupam toda a largura */
+                text-align: center; /* Centraliza o texto dos links */
+            }
+
+            h1 {
+                font-size: 2rem; /* Reduz o tamanho do título em telas menores */
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem; /* Reduz ainda mais o tamanho do título */
+            }
+
+            .section, .action-section {
+                padding: 15px; /* Reduz o espaçamento interno */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="C:\Users\iasmy\OneDrive\Desktop\Logo_Terra_e_Mar_Subaquático-removebg-preview.png" alt="Logo Conexão Sustentável"> <!-- Substitua pelo caminho da sua imagem -->
+            Conexão Sustentável
+        </div>
+        <nav>
+            <ul>
+                <li><a href="https://projetocearacientifico.github.io/inicial/">Início</a></li>
+                <li><a href="https://projetocearacientifico.github.io/baixoo/">O que vive lá em baixo</a></li>
+                <li><a href="https://projetocearacientifico.github.io/sustentabilidad/">Sustentabilidade na prática</a></li>
+                <li><a href="https://projetocearacientifico.github.io/curiosidades1/">Curiosidades do fundo do mar</a></li>
+                <li><a href="https://projetocearacientifico.github.io/quiz_novo/">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1>Ameaças à Vida Marinha</h1>
+    <p>Os oceanos enfrentam diversas ameaças que impactam a vida marinha e a saúde dos ecossistemas. Aqui estão algumas das principais ameaças:</p>
+
+    <div class="section">
+        <h2>1. Poluição</h2>
+        <p>A poluição marinha é um dos maiores desafios que os oceanos enfrentam. O lixo plástico, produtos químicos e resíduos industriais estão devastando os ecossistemas marinhos.</p>
+        <ul>
+            <li>Mais de 8 milhões de toneladas de plástico entram nos oceanos anualmente.</li>
+            <li>Os microplásticos são ingeridos por organismos marinhos, afetando toda a cadeia alimentar.</li>
+            <li>Substâncias químicas, como pesticidas e metais pesados, contaminam a água e os organismos.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>2. Sobrepesca</h2>
+        <p>A sobrepesca ocorre quando a captura de peixes excede a capacidade de reprodução das espécies, levando à diminuição das populações de peixes.</p>
+        <ul>
+            <li>Estima-se que 34% das populações de peixes estão sobreexploradas ou esgotadas.</li>
+            <li>A pesca ilegal e não regulamentada agrava o problema, prejudicando a biodiversidade.</li>
+            <li>Espécies como o atum e o bacalhau estão em risco de extinção devido à sobrepesca.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>3. Mudanças Climáticas</h2>
+        <p>As mudanças climáticas estão afetando os oceanos de várias maneiras, incluindo o aumento da temperatura da água e a acidificação dos oceanos.</p>
+        <ul>
+            <li>Os recifes de corais estão sofrendo com o aumento da temperatura, levando ao branqueamento dos corais.</li>
+            <li>A acidificação dos oceanos, causada pela absorção de CO2, afeta a capacidade de organismos como moluscos e corais de formar suas conchas.</li>
+            <li>As mudanças nos padrões de temperatura e salinidade afetam a migração e a reprodução de várias espécies marinhas.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>4. Destruição de Habitat</h2>
+        <p>A destruição de habitats marinhos, como recifes de corais e manguezais, compromete a vida marinha e a biodiversidade.</p>
+        <ul>
+            <li>Os recifes de corais são vitais para a proteção costeira e a biodiversidade, mas estão sendo destruídos por atividades humanas e mudanças climáticas.</li>
+            <li>Os manguezais, que servem como berçários para muitas espécies, estão sendo desmatados para dar lugar a áreas urbanas e agrícolas.</li>
+            <li>A degradação de habitats marinhos resulta na perda de espécies e na diminuição da resiliência dos ecossistemas.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>5. Invasão de Espécies Exóticas</h2>
+        <p>Espécies exóticas invasoras podem causar danos significativos aos ecossistemas marinhos, competindo com espécies nativas por recursos.</p>
+        <ul>
+            <li>Espécies como a água-viva listrada e o mexilhão zebra têm causado impactos negativos em ecossistemas e indústrias pesqueiras.</li>
+            <li>Essas espécies podem alterar a estrutura da comunidade marinha e prejudicar a biodiversidade local.</li>
+        </ul>
+    </div>
+
+    <div class="action-section">
+        <h2>Como Ajudar</h2>
+        <p>Existem várias maneiras de contribuir para a preservação da vida marinha:</p>
+        <ul>
+            <li>Reduza o uso de plásticos descartáveis.</li>
+            <li>Participe de limpezas de praias e oceanos.</li>
+            <li>Escolha produtos de pesca sustentáveis.</li>
+            <li>Eduque-se e compartilhe informações sobre a conservação marinha.</li>
+            <li>Considere apoiar organizações que trabalham pela proteção dos oceanos.</li>
+        </ul>
+    </div>
+</body>
+</html>
